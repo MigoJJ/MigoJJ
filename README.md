@@ -27,7 +27,7 @@
 ### 🏥 &nbsp;EMR Systems &nbsp;<code>emr-systems/</code>
 > *EMR 소프트웨어 및 백엔드 연동*
 
-- 🧩 &nbsp;**[MigoJJ-GDSEMR_ver_1.2001](https://github.com/MigoJJ/MigoJJ-GDSEMR_ver_1.2001)**
+- 🧩 &nbsp;**[MigoJJ-GDSEMR_ver_1.3](https://github.com/MigoJJ/MigoJJ-GDSEMR_ver_1.3)**
   - ↳ 멀티 티어 Gradle 기반 EMR 소프트웨어 워크스페이스
 - 🔌 &nbsp;**[APIGDSEMR](https://github.com/MigoJJ/APIGDSEMR)**
   - ↳ EMR 시스템 연동 API 모듈
