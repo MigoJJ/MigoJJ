@@ -31,8 +31,6 @@
   - ↳ 멀티 티어 Gradle 기반 EMR 소프트웨어 워크스페이스
 - 🔌 &nbsp;**[APIGDSEMR](https://github.com/MigoJJ/APIGDSEMR)**
   - ↳ EMR 시스템 연동 API 모듈
-- ⚙️ &nbsp;**[AppGDS](https://github.com/MigoJJ/AppGDS)**
-  - ↳ 임상 자동화 유틸리티 앱
 - 🗄️ &nbsp;**[Ittia_version_1.0](https://github.com/MigoJJ/Ittia_version_1.0)**
   - ↳ 레거시 시스템 버전 1.0
 
